@@ -1,0 +1,1 @@
+"""Submission entry point."""
